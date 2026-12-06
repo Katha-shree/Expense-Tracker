@@ -1,16 +1,30 @@
-# React + Vite
+﻿# Expense Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A React + Vite expense tracking web application for monitoring spending, comparing income versus expenses, and viewing category breakdowns and daily trends.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Deployed App: https://expense-tracker-pi-lac.vercel.app/
+- Repository: https://github.com/nilimeshbasu/Expense-Tracker
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Search & Filtering: Search transactions by title or category and filter by category or month.
+- Visual Analytics: Track Expenses by Category (Pie), Income vs Expense (Bar), and Daily Expense Trend (Line).
+- Fast Local Development: Powered by Vite with hot module replacement and ESLint/Oxlint checks.
 
-## Expanding the Oxlint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- Frontend: React, Vite, JavaScript, CSS, HTML
+- Deployment: Vercel
+
+## Getting Started Locally
+
+1. Clone: git clone https://github.com/nilimeshbasu/Expense-Tracker.git and cd Expense-Tracker
+2. Install: npm install
+3. Run dev server: npm run dev
+4. Build: npm run build
+
+## Author
+
+- Nilimesh Basu (nilimeshbasu) - nilimeshbasu000@gmail.com
