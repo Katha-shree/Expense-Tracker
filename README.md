@@ -18,13 +18,6 @@ A React + Vite expense tracking web application for monitoring spending, compari
 - Frontend: React, Vite, JavaScript, CSS, HTML
 - Deployment: Vercel
 
-## Getting Started Locally
 
-1. Clone: git clone https://github.com/nilimeshbasu/Expense-Tracker.git and cd Expense-Tracker
-2. Install: npm install
-3. Run dev server: npm run dev
-4. Build: npm run build
 
-## Author
 
-- Nilimesh Basu (nilimeshbasu) - nilimeshbasu000@gmail.com
