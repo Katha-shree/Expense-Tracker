@@ -1,23 +1,12 @@
-﻿# Expense Tracker
+# Expense Tracker
 
-A React + Vite expense tracking web application for monitoring spending, comparing income versus expenses, and viewing category breakdowns and daily trends.
+A React web application for tracking expenses, built and deployed from the `Expense Tracker` project.
 
-## Live Demo
+## Live Demo & Repository
 
-- Deployed App: https://expense-tracker-pi-lac.vercel.app/
-- Repository: https://github.com/nilimeshbasu/Expense-Tracker
-
-## Features
-
-- Search & Filtering: Search transactions by title or category and filter by category or month.
-- Visual Analytics: Track Expenses by Category (Pie), Income vs Expense (Bar), and Daily Expense Trend (Line).
-- Fast Local Development: Powered by Vite with hot module replacement and ESLint/Oxlint checks.
-
-## Tech Stack
-
-- Frontend: React, Vite, JavaScript, CSS, HTML
-- Deployment: Vercel
-
+- **Live Vercel Deployment:** https://expensetracker-three-blue.vercel.app/
+- **GitHub Repository:** https://github.com/Katha-shree/Expense-Tracker
+- **Deployment Account Note:** Deployed via a secondary Vercel account linked to the `Katha-shree` GitHub repository (`main` branch).git pull --rebase origin main
 
 
 
